@@ -1,0 +1,15 @@
+# ARTHEA.dk - Robots.txt
+# Tillad alle søgemaskiner at crawle hele sitet
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /*.json$
+
+# Sitemap
+Sitemap: https://www.arthea.dk/sitemap.xml
+
+# Crawl-delay (valgfrit — beskytter mod for aggressiv crawling)
+# Crawl-delay: 1

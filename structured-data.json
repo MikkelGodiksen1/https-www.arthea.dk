@@ -1,0 +1,183 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HairSalon",
+      "@id": "https://www.arthea.dk/#organization",
+      "name": "ARTHEA",
+      "alternateName": "ARTHEA Frisør & Styling",
+      "description": "ARTHEA er en kreativ frisør- og stylingvirksomhed i København. Specialister i farvning, klipning, bryllupsfrisurer og moderne herreklip.",
+      "url": "https://www.arthea.dk",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.arthea.dk/images/arthea-logo.png"
+      },
+      "image": "https://www.arthea.dk/images/arthea-salon.jpg",
+      "telephone": "+45-XX-XX-XX-XX",
+      "email": "info@arthea.dk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "INDSÆT GADENAVN OG NUMMER",
+        "addressLocality": "København",
+        "addressRegion": "Hovedstaden",
+        "postalCode": "INDSÆT POSTNUMMER",
+        "addressCountry": "DK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "55.6761",
+        "longitude": "12.5683"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "15:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/artheaofficial.id/",
+        "https://www.facebook.com/myarthea/",
+        "https://linktr.ee/ArtheaOfficial"
+      ],
+      "priceRange": "$$",
+      "currenciesAccepted": "DKK",
+      "paymentAccepted": "Cash, Credit Card, MobilePay",
+      "areaServed": {
+        "@type": "City",
+        "name": "København",
+        "sameAs": "https://da.wikipedia.org/wiki/K%C3%B8benhavn"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Thea",
+        "jobTitle": "Grundlægger & Frisør"
+      },
+      "foundingDate": "2020",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Behandlinger",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Klipning",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Dameklipning",
+                  "description": "Professionel dameklipning med konsultation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Herreklipning",
+                  "description": "Moderne herreklipning og styling"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Farvning",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Balayage",
+                  "description": "Naturlig håndmalet farveteknik"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Highlights",
+                  "description": "Professionelle highlights og lyse striber"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Bryllup",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Bryllupsfrisure",
+                  "description": "Komplet bryllupspakke med prøvefrisure"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.arthea.dk/#website",
+      "url": "https://www.arthea.dk",
+      "name": "ARTHEA",
+      "description": "Frisør & Styling i København",
+      "publisher": {
+        "@id": "https://www.arthea.dk/#organization"
+      },
+      "inLanguage": "da-DK"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.arthea.dk/#webpage",
+      "url": "https://www.arthea.dk",
+      "name": "ARTHEA | Frisør & Styling i København — Book Online",
+      "isPartOf": {
+        "@id": "https://www.arthea.dk/#website"
+      },
+      "about": {
+        "@id": "https://www.arthea.dk/#organization"
+      },
+      "inLanguage": "da-DK"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hvor ligger ARTHEA frisør?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ARTHEA ligger i København. Se vores adresse og find vej på vores kontaktside."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan jeg booke tid online hos ARTHEA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, du kan nemt booke tid online via vores hjemmeside. Vi tilbyder online booking 24/7."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvilke behandlinger tilbyder ARTHEA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ARTHEA tilbyder et bredt udvalg af behandlinger, herunder klipning, farvning, balayage, highlights, bryllupsfrisurer og styling for både damer og herrer."
+          }
+        }
+      ]
+    }
+  ]
+}

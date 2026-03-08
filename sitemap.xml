@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Forside -->
+  <url>
+    <loc>https://www.arthea.dk/</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.arthea.dk/" />
+  </url>
+
+  <!-- Om os -->
+  <url>
+    <loc>https://www.arthea.dk/about</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.arthea.dk/about" />
+  </url>
+
+  <!-- Behandlinger / Services -->
+  <url>
+    <loc>https://www.arthea.dk/services</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.arthea.dk/services" />
+  </url>
+
+  <!-- Booking -->
+  <url>
+    <loc>https://www.arthea.dk/booking</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.arthea.dk/booking" />
+  </url>
+
+  <!-- Kontakt -->
+  <url>
+    <loc>https://www.arthea.dk/contact</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.arthea.dk/contact" />
+  </url>
+
+  <!--
+    Tilføj flere URLs her efterhånden som sitet udvides:
+    - Blogindlæg
+    - Individuelle behandlingssider
+    - Gallerisider
+  -->
+
+</urlset>
